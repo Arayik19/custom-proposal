@@ -120,6 +120,7 @@ export default function ConfirmedPage() {
         <h1 className="font-script text-4xl sm:text-5xl text-amber-600 mb-2">
           It's a Date!
         </h1>
+
         <p className="text-gray-500 mb-8">Here are the details</p>
 
         <div className="bg-amber-50 rounded-2xl p-6 mb-6">
